@@ -1,0 +1,44 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "20231101.yo",
+  "dataset_name": "wikipedia",
+  "dataset_size": 19081408,
+  "description": "",
+  "download_size": 8861465,
+  "features": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "url": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "title": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 27942873,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 19081408,
+      "num_examples": 33819,
+      "dataset_name": "wikipedia"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
